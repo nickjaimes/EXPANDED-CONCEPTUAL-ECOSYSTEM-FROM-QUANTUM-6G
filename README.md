@@ -558,3 +558,9 @@ From these grand visions, practical starting points:
 5. Quantum Ethics Framework: Develop guidelines before technology matures
 
 The invitation: Start where you are, with what you have, to build pieces of this quantum future. The whole emerges from interconnected parts, each contributing to a civilization worthy of our quantum potential.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1 QUANTUM INTERNET PROTOCOL SUITE (QIPS) - COMPREHENSIVE DEEP DIVE`
